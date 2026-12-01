@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-18T09:16:53.602Z",
+  "generatedAt": "2026-12-01T16:22:27.010Z",
   "models": {
     "buluke:217": {
       "name": "齿轮橡皮联动",
@@ -1790,18 +1790,6 @@
       "hash": "54e6f8664390",
       "missingCount": 0
     },
-    "buluke:405": {
-      "name": "桁架结构",
-      "sourceId": "405",
-      "source": "buluke",
-      "pack": "models/buluke_405/buluke_405.05e248c70fc1.pack.gz",
-      "manifest": "models/buluke_405/buluke_405.manifest.json",
-      "fileCount": 61,
-      "rawBytes": 113017,
-      "gzipBytes": 20114,
-      "hash": "05e248c70fc1",
-      "missingCount": 0
-    },
     "buluke:406": {
       "name": "桁架结构2",
       "sourceId": "406",
@@ -2484,18 +2472,6 @@
       "rawBytes": 285728,
       "gzipBytes": 47931,
       "hash": "781b3078dc9f",
-      "missingCount": 0
-    },
-    "buluke:484": {
-      "name": "打鼓机器人",
-      "sourceId": "484",
-      "source": "buluke",
-      "pack": "models/buluke_484/buluke_484.a042bf4a117a.pack.gz",
-      "manifest": "models/buluke_484/buluke_484.manifest.json",
-      "fileCount": 196,
-      "rawBytes": 480570,
-      "gzipBytes": 76220,
-      "hash": "a042bf4a117a",
       "missingCount": 0
     },
     "buluke:486": {
