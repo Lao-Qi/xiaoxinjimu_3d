@@ -130,12 +130,6 @@
 /static/resource-packs/buluke-model-packs/models/buluke_218/buluke_218.manifest.json
   Cache-Control: public, max-age=31536000, immutable
 
-/static/resource-packs/buluke-model-packs/models/buluke_219/buluke_219.f3d7347decd7.pack.gz
-  Cache-Control: public, max-age=31536000, immutable
-
-/static/resource-packs/buluke-model-packs/models/buluke_219/buluke_219.manifest.json
-  Cache-Control: public, max-age=31536000, immutable
-
 /static/resource-packs/buluke-model-packs/models/buluke_220/buluke_220.96ae4508471b.pack.gz
   Cache-Control: public, max-age=31536000, immutable
 
@@ -1118,12 +1112,6 @@
   Cache-Control: public, max-age=31536000, immutable
 
 /static/resource-packs/buluke-model-packs/models/buluke_429/buluke_429.manifest.json
-  Cache-Control: public, max-age=31536000, immutable
-
-/static/resource-packs/buluke-model-packs/models/buluke_432/buluke_432.3f6a89641813.pack.gz
-  Cache-Control: public, max-age=31536000, immutable
-
-/static/resource-packs/buluke-model-packs/models/buluke_432/buluke_432.manifest.json
   Cache-Control: public, max-age=31536000, immutable
 
 /static/resource-packs/buluke-model-packs/models/buluke_433/buluke_433.0e0d26c71be7.pack.gz

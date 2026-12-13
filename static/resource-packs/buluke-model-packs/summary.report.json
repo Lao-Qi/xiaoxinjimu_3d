@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T16:22:27.010Z",
-  "models": 239,
+  "generatedAt": "2026-12-13T06:59:23.950Z",
+  "models": 237,
   "skipped": 0,
-  "totalRawBytes": 329417570,
-  "totalGzipBytes": 48730220,
-  "averageRawBytes": 1378316,
-  "averageGzipBytes": 203892,
+  "totalRawBytes": 329067946,
+  "totalGzipBytes": 48664380,
+  "averageRawBytes": 1388472,
+  "averageGzipBytes": 205335,
   "gzipSize": {
-    "bytes": 48730220,
-    "kb": 47588.11,
-    "mb": 46.47
+    "bytes": 48664380,
+    "kb": 47523.81,
+    "mb": 46.41
   },
   "rawSize": {
-    "bytes": 329417570,
-    "kb": 321696.85,
-    "mb": 314.16
+    "bytes": 329067946,
+    "kb": 321355.42,
+    "mb": 313.82
   },
   "outputs": [
     {
@@ -65,30 +65,6 @@
       "verified": true,
       "manifest": "models/buluke_218/buluke_218.manifest.json",
       "pack": "models/buluke_218/buluke_218.a3175da34a87.pack.gz"
-    },
-    {
-      "modelId": "buluke:219",
-      "sourceId": "219",
-      "source": "buluke",
-      "name": "吊桥",
-      "entry": "UploadFile/1/BooketFiled/202210292156900532286.ldr",
-      "fileCount": 107,
-      "raw": {
-        "bytes": 209755,
-        "kb": 204.84,
-        "mb": 0.2
-      },
-      "gzip": {
-        "bytes": 40219,
-        "kb": 39.28,
-        "mb": 0.04
-      },
-      "missingCount": 0,
-      "missingSample": [],
-      "hash": "f3d7347decd7",
-      "verified": true,
-      "manifest": "models/buluke_219/buluke_219.manifest.json",
-      "pack": "models/buluke_219/buluke_219.f3d7347decd7.pack.gz"
     },
     {
       "modelId": "buluke:220",
@@ -4049,30 +4025,6 @@
       "verified": true,
       "manifest": "models/buluke_429/buluke_429.manifest.json",
       "pack": "models/buluke_429/buluke_429.15717158465f.pack.gz"
-    },
-    {
-      "modelId": "buluke:432",
-      "sourceId": "432",
-      "source": "buluke",
-      "name": "万向轮结构8",
-      "entry": "UploadFile/1/BooketFiled/20233223328484366891.ldr",
-      "fileCount": 83,
-      "raw": {
-        "bytes": 139869,
-        "kb": 136.59,
-        "mb": 0.13
-      },
-      "gzip": {
-        "bytes": 25621,
-        "kb": 25.02,
-        "mb": 0.02
-      },
-      "missingCount": 0,
-      "missingSample": [],
-      "hash": "3f6a89641813",
-      "verified": true,
-      "manifest": "models/buluke_432/buluke_432.manifest.json",
-      "pack": "models/buluke_432/buluke_432.3f6a89641813.pack.gz"
     },
     {
       "modelId": "buluke:433",

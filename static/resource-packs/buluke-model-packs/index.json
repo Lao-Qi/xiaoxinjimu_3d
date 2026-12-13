@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T16:22:27.010Z",
+  "generatedAt": "2026-12-13T06:59:23.950Z",
   "models": {
     "buluke:217": {
       "name": "齿轮橡皮联动",
@@ -24,18 +24,6 @@
       "rawBytes": 259483,
       "gzipBytes": 40312,
       "hash": "a3175da34a87",
-      "missingCount": 0
-    },
-    "buluke:219": {
-      "name": "吊桥",
-      "sourceId": "219",
-      "source": "buluke",
-      "pack": "models/buluke_219/buluke_219.f3d7347decd7.pack.gz",
-      "manifest": "models/buluke_219/buluke_219.manifest.json",
-      "fileCount": 107,
-      "rawBytes": 209755,
-      "gzipBytes": 40219,
-      "hash": "f3d7347decd7",
       "missingCount": 0
     },
     "buluke:220": {
@@ -2016,18 +2004,6 @@
       "rawBytes": 206059,
       "gzipBytes": 32550,
       "hash": "15717158465f",
-      "missingCount": 0
-    },
-    "buluke:432": {
-      "name": "万向轮结构8",
-      "sourceId": "432",
-      "source": "buluke",
-      "pack": "models/buluke_432/buluke_432.3f6a89641813.pack.gz",
-      "manifest": "models/buluke_432/buluke_432.manifest.json",
-      "fileCount": 83,
-      "rawBytes": 139869,
-      "gzipBytes": 25621,
-      "hash": "3f6a89641813",
       "missingCount": 0
     },
     "buluke:433": {
